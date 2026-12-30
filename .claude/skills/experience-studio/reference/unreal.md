@@ -1,6 +1,6 @@
 # Unreal: sites that make people stop
 
-Read this when the direction is at full strength: launches, portfolios, showcases, experiments, or any time Harsh asks for something unreal or mind boggling. Skip it for dashboards, tools and calm client work.
+Read this when the direction is at full strength: launches, showcases, experiments, or any time Harsh asks for something unreal or mind boggling. Skip it for dashboards, tools and calm client work. For portfolios and professional sites, take the finish and the motion from here, not the playful scenes, unless Harsh asks for one.
 
 These set the height of the bar. Study what makes them work, then find this project's own version. Never copy a scene, asset, layout or line of code from them.
 
@@ -29,11 +29,13 @@ For fresh examples, browse [Sites of the Year](https://www.awwwards.com/websites
 
 ## Find this project's version
 
+The world must already have passed the tests in SKILL.md. These questions make a fitting world stronger. They cannot rescue one that doesn't fit.
+
 - What could a visitor do here that should not be possible in a browser?
 - What if the product's main idea were a place, a creature, a machine or a toy?
 - What is the smallest version of that which could be finished perfectly?
 
-Write three answers. Drop any that would work just as well for another product. Put the best one on the direction card as the one device, with a rough working version to try.
+Write three answers. Drop any that would work just as well for another product, or that would make this visitor take it less seriously. Put the best one on the direction card as the one device, with a rough working version to try.
 
 Start with the cheapest thing that delivers the idea: CSS and SVG, then canvas, video or an image sequence, then Three.js or shaders. Use 3D when the idea needs it, not to look expensive.
 

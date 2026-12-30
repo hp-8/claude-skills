@@ -18,9 +18,45 @@ A small fix to an existing product keeps that product's look. Use this file to c
 
 ## Find the world first
 
-Before choosing fonts or colours, finish this sentence: "This product is about ___, so the page behaves like ___." The answer should be a thing, place or moment, not an adjective. "Modern and clean" is not a world.
+A world is the mood, material and behaviour that make this site feel like itself. It is not a costume. The right one feels obvious once you see it, and nobody has to explain it.
 
-What good answers looked like in past work:
+**1. Start with the visitor, not the idea.** Write down:
+
+- Who arrives, and what they are deciding.
+- What they must believe before they act.
+- How they should feel, in two or three plain words.
+- What would make them leave or take this less seriously.
+- What already exists and is worth keeping: artwork, colours, type, voice.
+
+If the purpose or the feeling is unclear, ask Harsh before designing. One question here saves a whole wrong sketch.
+
+**2. Pick how literal the world may be.**
+
+| Kind of site | Where the world comes from | How literal |
+|---|---|---|
+| Experiment, game, single idea product | What the product does | Can be a full scene: an eyelid, a dream, a notebook |
+| Tool or business product | The thing people receive or use | One familiar object, used with restraint: a memo, a poster |
+| Portfolio, personal, professional or client site | The person or company's own character, work and standards | Not a scene. It shows in type, light, colour, pace, motion and how the work is presented |
+| Finance, health, legal, anything high trust | Clarity and care | Barely visible. Craft is the world |
+
+On a professional site the work is the spectacle. The page is the gallery, not another exhibit. It can still be striking: extraordinary type, a beautiful image, work that comes alive when touched, transitions that feel expensive.
+
+**3. Write at least five candidates.** Make them really different from each other, and include one built from what already exists. Avoid puns, wordplay and metaphors about the act of working, such as building sites, blueprints, workshops, launchpads and toolboxes. Those describe everyone.
+
+**4. Test each one. One no and it is out:**
+
+- **Fit:** would this visitor trust them more after five seconds?
+- **No explanation:** does it make sense to someone who never hears the concept?
+- **Truth:** does it come from something real about this product or person, rather than a clever link?
+- **Respect:** does it make the work look better, not smaller or sillier?
+- **Beauty:** with the concept ignored, is it still a page people would admire?
+- **Lasting:** will it still feel right on the tenth visit, and in a year?
+
+If a candidate only survives because the idea is clever, it is out. If none survive, go back to step 1 and don't lower the bar.
+
+**A miss to learn from:** harshpatadia.com was once sketched as a green building site fence with peepholes into the projects, because Harsh "is always building". Harsh rejected it as wrong for a professional portfolio. It failed fit, explanation, truth and respect: founders were deciding whether to trust an engineer, and got a joke about plywood that cropped the work into small circles and dropped the site's existing character.
+
+What good answers looked like for products and experiments:
 
 | Project | Idea | World |
 |---|---|---|
@@ -31,7 +67,7 @@ What good answers looked like in past work:
 | Pitchcraft | winning a client with design | a stark Swiss poster of black blocks and one orange |
 | Toronto AI map | who builds AI here | the city itself, in 3D, at its real time of day |
 
-These show the size of the leap. Never reuse their palettes, fonts or devices for a new project. If a new design could be mistaken for one of them, start again.
+These work because each world is what the product does. They are not a model for portfolios or company sites. Never reuse their palettes, fonts or devices for a new project. If a new design could be mistaken for one of them, start again.
 
 ## Design the experience too
 
@@ -48,7 +84,7 @@ Show these together:
 1. **A picture of the first screen**, at desktop and phone width, with the real headline and real fonts and colours. A quick standalone sketch page, screenshotted, is enough. Keep it out of the project's code. A description in words does not count.
 2. **The signature interaction, working.** Make it live in the sketch page so Harsh can try it, even roughly. If it can't be made to work yet, show its steps as frames.
 3. **A short direction card:**
-   - **World:** the "behaves like" sentence, and why it fits this product.
+   - **World:** what it is in one plain sentence, who is visiting, what they should feel, and why this earns their trust.
    - **Type and colour:** the fonts, the palette and what the accent is for.
    - **The one device:** what people will remember, and how it moves or responds.
    - **Experience:** the first win and how many steps it takes, the reason to come back, and the three to five micro-interactions that matter most.
@@ -57,7 +93,7 @@ Show these together:
    - **Volume:** full strength or turned down, and why.
    - **Risk:** the most likely reason this direction is wrong.
 
-For Harsh's own products, show one recommended direction and describe one real alternative in a line or two. For client work, show two clearly different directions, one safer and one bolder, using the client's existing brand assets. Write those cards so they can be forwarded to the client as they are.
+For Harsh's own products, show one recommended direction and describe one real alternative in a line or two. For a portfolio, personal site or full rebrand, taste matters too much to guess: first show three quick first screens that differ in feeling, not just colour, with one built from the existing identity. Say which you would choose and why. Build the working interaction only for the one Harsh picks. For client work, show two clearly different directions, one safer and one bolder, using the client's existing brand assets. Write those cards so they can be forwarded to the client as they are.
 
 If it isn't clear whether the work is for Harsh or a client, ask before sketching.
 
@@ -79,7 +115,7 @@ Skip this step only for small fixes inside an existing look, or when Harsh says 
 
 ## Avoid
 
-- The dark editorial look as a default: near black page, italic serif, gold accent words, thin outlined cards, small spaced out capitals. It belongs to harshpatadia.com only.
+- The dark editorial look as a default: near black page, italic serif, gold accent words, thin outlined cards, small spaced out capitals. It belongs to harshpatadia.com only. When redesigning that site, treat its look and its night sky artwork as something to build on, not something to throw away.
 - Purple gradients, glowing edges, glass panels and other looks that would suit any AI startup.
 - Rows of identical cards with an icon, a heading and a line of text.
 - Small labels above headings.
@@ -95,14 +131,16 @@ Skip this step only for small fixes inside an existing look, or when Harsh says 
 
 ## How bold
 
+- **Portfolio, personal and professional sites:** full strength in craft, restrained in concept. Impress with quality, not with a gimmick.
 - **Own products and experiments:** full strength. Aim for the level in [reference/unreal.md](reference/unreal.md).
 - **Client work:** the client's brand and audience lead. Keep the idea and the craft, and turn the volume down to suit them.
 - **Dashboards, settings and tools:** clarity first. The world shows up in type, colour and wording, not in effects.
 
 ## Last check
 
-1. Cover the logo. Can you still tell what this product is about?
-2. Could a competitor swap in their name and use the page? If yes, the world is too thin.
-3. Is there one thing a visitor would describe to a friend?
-4. Is every line of text easy to read?
-5. Have you used it, not just looked at it? Run the checks at the end of [reference/experience.md](reference/experience.md).
+1. Does it suit the person visiting and what they are deciding? If not, stop here, whatever the other answers are.
+2. Cover the logo. Can you still tell what this is about?
+3. Could a competitor swap in their name and use the page? If yes, the world is too thin.
+4. Is there one thing a visitor would describe to a friend?
+5. Is every line of text easy to read?
+6. Have you used it, not just looked at it? Run the checks at the end of [reference/experience.md](reference/experience.md).
