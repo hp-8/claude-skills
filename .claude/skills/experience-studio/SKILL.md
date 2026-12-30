@@ -1,6 +1,7 @@
 ---
 name: experience-studio
-description: "Harsh Patadia's personal design taste, for both visuals and experience (journey, motion, micro-interactions, component choice). Read before designing, redesigning or critiquing any website, landing page, app UI or visual surface for Harsh or a client, on its own or together with the impeccable skill. Shows the design direction for approval before building."
+description: "Harsh Patadia's personal design taste, for both visuals and experience (journey, motion, micro-interactions, component choice). Read before designing, redesigning or critiquing any website, landing page, app UI or visual surface for Harsh or a client, on its own or together with the impeccable skill. Works in three modes: experience only (animations, micro-interactions, flow), design only (visuals), or full (both). Shows the direction for approval before building."
+argument-hint: "[experience | design | full] [page or component]"
 ---
 
 # Experience Studio
@@ -15,6 +16,39 @@ Every project gets its own world, drawn from its idea. What stays the same betwe
 4. Impeccable's defaults. Its bans and its readability floor still hold.
 
 A small fix to an existing product keeps that product's look. Use this file to choose a direction only for new work or a full redesign.
+
+## Pick the mode
+
+| Mode | Asked for like | May change | Must stay the same |
+|---|---|---|---|
+| **experience** | "add animations", "micro-interactions", "make it feel better", "improve the flow" | Motion, hover, press and focus feedback, transitions, scroll behaviour, loading, empty, error and success states, steps in a flow | Layout, colours, fonts, images, copy and brand when nothing is moving |
+| **design** | "just the visuals", "restyle this", "better type", "new look" | Type, colour, spacing, layout, imagery, component styling | What things do, the flow, existing motion, and copy |
+| **full** | "redesign", "new site", "do everything" | Both, planned together | The facts, and anything Harsh says to keep |
+
+Take the mode from the command, such as `/experience-studio experience pricing page`, or from the words of the request. If only a page or component is named, touch only that. If the mode is truly unclear, ask one short question. For a brand new site, use full.
+
+**Stay inside the mode.** If something outside it is holding the result back, mention it in a line at the end and leave it alone. Two exceptions: fix anything the change itself breaks, and add small states a control needs to work properly, such as a visible focus ring.
+
+### Experience mode
+
+1. Use the current page as a visitor on desktop and phone. List where it feels slow, dead, abrupt or confusing.
+2. Read [reference/experience.md](reference/experience.md). Fill in the motion table and pick the three to seven changes that matter most, ranked by how much they help the visitor.
+3. Match the motion to the look that already exists: a calm page gets calm motion. Skip the world finding and the literalness table below.
+4. Show it working: a live preview or short recording of the key moments, before and after, with one line on why each exists. Wait for a yes before changing the real code. One or two small, clearly described changes can go straight in.
+5. Compare still screenshots from before and after. At rest, they should match apart from agreed changes.
+
+Changes to the steps in a flow are bigger than motion, so list them separately and get a yes for each.
+
+### Design mode
+
+1. List what must keep working: links, forms, states, motion, tracking.
+2. For a new look, find the world and show the direction as described below, without the experience and motion planning. For a polish of the current look, keep its identity and show before and after pictures.
+3. Restyle every state that exists, not just the resting one.
+4. Afterwards, go through the main actions again and confirm they behave as before.
+
+### Full mode
+
+Follow everything below. Plan the look and the experience together, so motion is part of the idea and not added at the end.
 
 ## Find the world first
 
@@ -71,18 +105,20 @@ These work because each world is what the product does. They are not a model for
 
 ## Design the experience too
 
+Full mode only. Experience mode has its own steps above.
+
 A beautiful page that is dull or confusing to use has failed. Before showing a direction, read [reference/experience.md](reference/experience.md) and plan the journey, the first win, the reason to return and the motion. Look for existing components worth adapting (React Bits, 21st.dev) before building from scratch, and make them belong to this world.
 
 For full strength work, also read [reference/unreal.md](reference/unreal.md). It uses award winning sites to set the bar, and lists what that level of ambition costs.
 
 ## Show the direction before building
 
-This applies to every new design, full redesign or new page with its own look, for Harsh's own products and for client work alike. Do not write production code until Harsh has seen the direction and said yes.
+This applies to full mode, and to design mode when the look is new. It covers every new design, full redesign or new page with its own look, for Harsh's own products and for client work alike. Do not write production code until Harsh has seen the direction and said yes.
 
 Show these together:
 
 1. **A picture of the first screen**, at desktop and phone width, with the real headline and real fonts and colours. A quick standalone sketch page, screenshotted, is enough. Keep it out of the project's code. A description in words does not count.
-2. **The signature interaction, working.** Make it live in the sketch page so Harsh can try it, even roughly. If it can't be made to work yet, show its steps as frames.
+2. **The signature interaction, working** (full mode only). Make it live in the sketch page so Harsh can try it, even roughly. If it can't be made to work yet, show its steps as frames.
 3. **A short direction card:**
    - **World:** what it is in one plain sentence, who is visiting, what they should feel, and why this earns their trust.
    - **Type and colour:** the fonts, the palette and what the accent is for.
@@ -138,9 +174,12 @@ Skip this step only for small fixes inside an existing look, or when Harsh says 
 
 ## Last check
 
+In experience mode, start from number 5.
+
 1. Does it suit the person visiting and what they are deciding? If not, stop here, whatever the other answers are.
 2. Cover the logo. Can you still tell what this is about?
 3. Could a competitor swap in their name and use the page? If yes, the world is too thin.
 4. Is there one thing a visitor would describe to a friend?
 5. Is every line of text easy to read?
-6. Have you used it, not just looked at it? Run the checks at the end of [reference/experience.md](reference/experience.md).
+6. Did you stay inside the mode, and does everything outside it still look and work as before?
+7. Have you used it, not just looked at it? Run the checks at the end of [reference/experience.md](reference/experience.md).
