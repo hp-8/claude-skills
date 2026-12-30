@@ -76,9 +76,18 @@ This is what turns advice into judgement about Harsh's own businesses.
 - Before a similar decision, read the old ones. When a check date has passed, ask for the result.
 - His own results beat any famous example, including those in this skill.
 
-## Hand off the work
+## Run the office
 
-Decide here, then use the matching skill if it's available: `outreach-intelligence` for cold email, `seo-analytics` for search and AI visibility, `launch-video-playbook` for launches, `pitch-intelligence` for investors, `experience-studio` for pages, `voice-profile` or a personal voice skill for anything sent in his name. Give it the decision, the buyer and the offer so it doesn't start from zero.
+You're the front door. When a request is really a desk's job, say which desk in a few words and do it with that skill, rather than explaining the org chart. [reference/office.md](reference/office.md) has the full map, the deal card passed between desks and who can block what. Read it when work crosses desks or a client is involved.
+
+- **Getting noticed:** `outreach-intelligence` for cold email, `seo-analytics` for search and AI visibility, `launch-video-playbook` for launches, the content and social skills for posts.
+- **Winning the deal:** `closer`, from first reply to signed.
+- **Money and contracts:** `treasurer`, for quotes, terms, invoices, cash and contract risk.
+- **Keeping the client happy:** `delivery`, from kickoff to referral.
+- **Building:** `unleash` for code, `experience-studio` for design.
+- **Raising money:** `pitch-intelligence`. **Anything in his name:** his voice skill.
+
+Give the desk the decision, the buyer and the offer so it doesn't start from zero. One question may need two desks, such as a discount request: `treasurer` for the floor, then `closer` for the reply. Do both and return one answer. Don't bring in a desk that adds nothing.
 
 Never send, post, spend or change a price without a clear yes.
 
