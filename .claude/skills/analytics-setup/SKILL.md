@@ -1,6 +1,6 @@
 ---
 name: analytics-setup
-description: Sets up the full analytics and search-visibility stack on any web project in one run - Google Analytics 4 with conversion events, Google Search Console, Bing Webmaster Tools, Microsoft Clarity (heatmaps/recordings), IndexNow (instant Bing/ChatGPT-search indexing) and Vercel Speed Insights. Use when the user says "set up analytics", "add Google Analytics", "add Bing", "connect Search Console", "/analytics-setup", or launches a new public site. For on-page SEO/keywords/schema use the seo-analytics skill.
+description: Sets up the full analytics and search-visibility stack on any web project in one run - Google Analytics 4 with conversion events, Google Search Console, Bing Webmaster Tools, Microsoft Clarity (heatmaps/recordings), IndexNow (faster Bing indexing) and Vercel Speed Insights. Use when the user says "set up analytics", "add Google Analytics", "add Bing", "connect Search Console", "/analytics-setup", or launches a new public site. For on-page SEO/keywords/schema use the seo-analytics skill.
 ---
 
 # Analytics + search-visibility setup
@@ -13,7 +13,7 @@ Run per project. Do all code work; ask only for IDs that exist in the user's acc
 |---|---|---|
 | Google Analytics 4 | traffic, sources, conversions | Measurement ID `G-…` |
 | Google Search Console | Google indexing, queries, CTR | verification (DNS preferred, or meta token) |
-| Bing Webmaster Tools | Bing + ChatGPT search + Copilot indexing | import from GSC, or `msvalidate.01` token |
+| Bing Webmaster Tools | Bing + Copilot indexing, and one source for ChatGPT search | import from GSC, or `msvalidate.01` token |
 | Microsoft Clarity | heatmaps, session recordings, rage clicks | Clarity project ID |
 | IndexNow | push new/changed URLs to Bing/Yandex instantly | nothing (key generated) |
 | Vercel Speed Insights | real-user Core Web Vitals | nothing (Vercel only) |

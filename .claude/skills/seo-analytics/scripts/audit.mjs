@@ -3,10 +3,11 @@
 // Usage: node audit.mjs <build-dir> [--site https://example.com]
 import fs from "node:fs";
 import path from "node:path";
+import { allowed } from "./robots.mjs";
 
 const args = process.argv.slice(2);
 const dir = args.find((a) => !a.startsWith("--"));
-const site = (args[args.indexOf("--site") + 1] || "").replace(/\/$/, "");
+const site = ((args.includes("--site") && args[args.indexOf("--site") + 1]) || "").replace(/\/$/, "");
 if (!dir || !fs.existsSync(dir)) {
   console.error("usage: node audit.mjs <build-dir> [--site https://example.com]");
   process.exit(2);
@@ -101,7 +102,10 @@ else {
   const r = fs.readFileSync(robotsPath, "utf8");
   if (!/^sitemap:/im.test(r)) err("robots.txt", "no Sitemap: line");
   if (/^disallow:\s*\/\s*$/im.test(r)) warn("robots.txt", "contains 'Disallow: /' (check it is not blocking everything)");
-  for (const bot of ["GPTBot", "ClaudeBot", "PerplexityBot"]) if (!r.includes(bot)) warn("robots.txt", `${bot} not explicitly allowed`);
+  for (const bot of ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Google-Extended"])
+    if (!allowed(r, bot, "/")) err("robots.txt", `blocks ${bot}, so the site can't appear in its answers`);
+  for (const bot of ["GPTBot", "ClaudeBot"]) if (!allowed(r, bot, "/")) warn("robots.txt", `blocks ${bot} (training); fine if chosen on purpose`);
+  for (const u of noindexUrls) if (!allowed(r, "Googlebot", new URL(u).pathname)) err("robots.txt", `blocks ${u}, so crawlers never see its noindex tag; allow it`);
 }
 
 const smPath = path.join(dir, "sitemap.xml");
@@ -109,6 +113,9 @@ if (!fs.existsSync(smPath)) err("sitemap.xml", "missing");
 else {
   const locs = [...fs.readFileSync(smPath, "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   if (!locs.length) err("sitemap.xml", "no <loc> entries");
+  const mods = [...fs.readFileSync(smPath, "utf8").matchAll(/<lastmod>([^<]+)/g)].map((m) => m[1].slice(0, 10));
+  if (!mods.length) warn("sitemap.xml", "no lastmod dates");
+  else if (mods.length > 3 && new Set(mods).size === 1) warn("sitemap.xml", `every page is dated ${mods[0]}; use real change dates, not the build date`);
   for (const l of locs) {
     if (site && !l.startsWith(site)) err("sitemap.xml", `${l} not on ${site}`);
     if (noindexUrls.has(l)) err("sitemap.xml", `${l} is noindex but listed`);
