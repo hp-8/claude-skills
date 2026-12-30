@@ -37,6 +37,8 @@ These show the size of the leap. Never reuse their palettes, fonts or devices fo
 
 A beautiful page that is dull or confusing to use has failed. Before showing a direction, read [reference/experience.md](reference/experience.md) and plan the journey, the first win, the reason to return and the motion. Look for existing components worth adapting (React Bits, 21st.dev) before building from scratch, and make them belong to this world.
 
+For full strength work, also read [reference/unreal.md](reference/unreal.md). It uses award winning sites to set the bar, and lists what that level of ambition costs.
+
 ## Show the direction before building
 
 This applies to every new design, full redesign or new page with its own look, for Harsh's own products and for client work alike. Do not write production code until Harsh has seen the direction and said yes.
@@ -93,7 +95,7 @@ Skip this step only for small fixes inside an existing look, or when Harsh says 
 
 ## How bold
 
-- **Own products and experiments:** full strength.
+- **Own products and experiments:** full strength. Aim for the level in [reference/unreal.md](reference/unreal.md).
 - **Client work:** the client's brand and audience lead. Keep the idea and the craft, and turn the volume down to suit them.
 - **Dashboards, settings and tools:** clarity first. The world shows up in type, colour and wording, not in effects.
 
