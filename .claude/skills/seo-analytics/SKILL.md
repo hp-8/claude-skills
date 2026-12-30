@@ -1,7 +1,6 @@
 ---
 name: seo-analytics
 description: 'Production SEO, AI visibility (AEO, GEO, LLM SEO: being recommended by ChatGPT, Claude, Gemini, Perplexity and Google AI answers) and analytics setup for any web project Harsh builds. Use when the user asks to make a site rank, be found, be recommended or cited by AI, be "production level", add SEO/AEO, meta tags, schema, sitemap, robots.txt, llms.txt, Google Analytics/GA4, Search Console, conversion tracking, keywords, or fix Bing/Google/Lighthouse SEO warnings. Also use before launching or deploying any public site.'
-'
 ---
 
 # SEO + AEO + Analytics
