@@ -92,7 +92,7 @@ Ask at the first real win, not at the end when everyone's tired.
 
 **Referral:** "Who else do you know who's stuck on this? Happy to help them the same way. I can write a two line intro for you to forward."
 
-**Next phase:** only something their results point to. Hand it to `closer`.
+**Next phase:** only something their results point to. Hand it to `sales`.
 
 ## At the end of every project
 

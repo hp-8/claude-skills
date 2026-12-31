@@ -1,6 +1,6 @@
 ---
 name: offers
-description: "The offer and value desk: designs what Harsh sells, proves what it's worth and sets up clients to spend more over time. Use for creating or fixing an offer, packaging services, raising prices, justifying a premium price, working out the value or return for a client, business cases, guarantees, bonuses, paid first steps, free tools that bring in leads, upsells, downsells, retainers, and choosing a niche worth serving. Trigger on 'how do I charge more', 'justify this price', 'what's this worth to them', 'build me an offer', 'why would they pay that', 'what do I sell them next', 'Hormozi this'. Built on Alex Hormozi's published ideas, adapted to selling AI and software projects. Not for the price floor (treasurer), the live deal (closer) or cold emails (outreach-intelligence)."
+description: "The offer and value desk: designs what Harsh sells, proves what it's worth and sets up clients to spend more over time. Use for creating or fixing an offer, packaging services, raising prices, justifying a premium price, working out the value or return for a client, business cases, guarantees, bonuses, paid first steps, free tools that bring in leads, upsells, downsells, retainers, and choosing a niche worth serving. Trigger on 'how do I charge more', 'justify this price', 'what's this worth to them', 'build me an offer', 'why would they pay that', 'what do I sell them next', 'Hormozi this'. Built on Alex Hormozi's published ideas, adapted to selling AI and software projects. Not for the price floor (treasurer), the live deal (sales) or cold emails (outreach-intelligence)."
 argument-hint: "[client, service or price, or: value | build | ladder | raise | magnet | niche | tear]"
 ---
 
@@ -85,7 +85,7 @@ Mark every number as **theirs**, **measured by us** or **assumed**. Assumed numb
 - **From `operator`:** the decision to fix the offer, usually when leads are fine and nobody buys.
 - **To `treasurer`:** the target price and stages, to check against the floor. Always before a client sees them.
 - **To `delivery`:** every promise, date and guarantee, before it's offered.
-- **To `closer`:** the value sums, the offer in three sentences, the likely doubt and the smaller option.
+- **To `sales`:** the value sums, the offer in three sentences, the likely doubt and the smaller option.
 - **To `outreach-intelligence`:** the buyer, the problem in their words, and the free tool if there is one.
 - **From `delivery`:** real results. Update the proof, then look at the price again.
 

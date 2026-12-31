@@ -64,7 +64,7 @@ The answer first: the number, or "sign", "sign after these changes", or "don't s
 
 ## Handing over
 
-- **To `closer`:** target price, terms, and what can be traded. Mark the floor as private.
+- **To `sales`:** target price, terms, and what can be traded. Mark the floor as private.
 - **From `delivery`:** accepted milestones (invoice the same day), changes to price, real hours at the end.
 - **To `delivery`:** "paid, go ahead", or "late, pause at the next milestone".
 - **To `operator`:** runway under three months, a client over about 40% of income, a project that lost money, or a product whose costs outrun its income.

@@ -63,10 +63,10 @@ Separate fact from guess. If you haven't seen that something works, don't tell t
 
 ## Handing over
 
-- **From `closer`:** the deal card. Compare it to the contract. If a promise is missing from the scope, raise it before kickoff, not in week three.
+- **From `sales`:** the deal card. Compare it to the contract. If a promise is missing from the scope, raise it before kickoff, not in week three.
 - **To `unleash` or `experience-studio`:** the goal, scope, not included, done means and the client's limits. Leave out prices and private notes.
 - **To `treasurer`:** each accepted milestone the same day, each change request before a price is given, and real hours at the end.
-- **To `closer`:** new needs and referrals, with the client's own words.
+- **To `sales`:** new needs and referrals, with the client's own words.
 - **To `operator`:** a client who costs more than they bring, or the same problem on two projects.
 
 The deal card and house rules are in the operator skill, at [../operator/reference/office.md](../operator/reference/office.md). If it isn't there, keep a short card: client, result wanted, scope, not included, done means, promises, risks, next step.

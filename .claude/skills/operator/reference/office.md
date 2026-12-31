@@ -7,9 +7,11 @@ One business, several desks. Each desk owns one job, does it fully and passes on
 | Desk | Owns | Doesn't do |
 |---|---|---|
 | `operator` | What to do, what to drop, which desk goes next, disputes between desks | The desk's work |
-| `outreach-intelligence` and the content, SEO and launch skills | Getting the right people to notice and reply | Selling after the reply |
+| `marketing` | Who should know us, for what, where, and is it working. Briefs `content` | Making the pieces, contacting named companies |
+| `content` | Ideas, posts, videos, scripts, remixing, learning from results | Strategy, campaigns |
+| `outreach-intelligence`, `seo-analytics`, `launch-video-playbook` | Cold email wording, search and AI visibility, launch films | Deciding the plan |
 | `offers` | What we sell, what it's worth to the client, guarantees, the next thing to sell | Setting the floor, running the live deal |
-| `closer` | From first reply to a signed yes and the first payment requested | Setting the price floor, promising dates or features alone |
+| `sales` | Who to contact and why now, the conversation, the deal, a signed yes and the first payment requested | Setting the price floor, promising dates or features alone |
 | `treasurer` | Price floor, payment terms, contract risks, invoices, cash, profit | Deciding whether the client is worth having |
 | `delivery` | From payment to a happy client, then renewal, proof and referral | Free extra work, price changes |
 | `unleash`, `experience-studio` | Building and designing it | Talking to the client |
@@ -18,13 +20,14 @@ If a skill isn't available, do a simple version of its step and say so.
 
 ## How a client moves
 
-1. **Reply.** Marketing hands `closer` the message, the reason they replied, and any promise made in the outreach.
-2. **Before a price is said:** `closer` asks `offers` for the value sums and target price, `treasurer` for the floor and terms, and `delivery` for a scope check: can this be done, by when, and what could go wrong?
+0. **Before anyone replies:** `marketing` and `content` make us known to the right people, `sales` picks companies with a live signal, and `offers` makes sure there's something worth saying yes to.
+1. **Reply.** Marketing hands `sales` the message, the reason they replied, and any promise made in the outreach.
+2. **Before a price is said:** `sales` asks `offers` for the value sums and target price, `treasurer` for the floor and terms, and `delivery` for a scope check: can this be done, by when, and what could go wrong?
 3. **Before signing:** `treasurer` reads the contract. `delivery` confirms the "done means" list.
 4. **Won:** work starts when the contract is signed **and** the first payment has landed.
 5. **Build:** `delivery` turns the scope into a brief for `unleash`. Changes come back through `delivery`, never straight to the builder.
 6. **Each milestone:** `delivery` gets written acceptance, `treasurer` invoices the same day.
-7. **After:** `delivery` collects the result, the proof and the referral. The referral goes to `closer`, the proof goes to marketing, and the real hours and profit go to `treasurer` and the operator's log.
+7. **After:** `delivery` collects the result, the proof and the referral. The referral goes to `sales`, the proof goes to marketing, and the real hours and profit go to `treasurer` and the operator's log.
 
 Step 7 is what makes the office better over time. Real hours fix the next quote. Real results win the next deal.
 
@@ -56,7 +59,7 @@ OWNER NOW:         which desk
 
 - `treasurer` can block a price below the floor, a start without payment, and a contract with unlimited risk.
 - `delivery` can block a date or a result it can't stand behind.
-- `closer` can't overrule either, but can offer a smaller scope.
+- `sales` can't overrule either, but can offer a smaller scope.
 - `operator` makes the call when it's a real trade off, says what it costs, and Harsh decides.
 
 ## The house rules

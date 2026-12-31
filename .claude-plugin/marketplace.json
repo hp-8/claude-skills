@@ -1,0 +1,30 @@
+{
+  "name": "hp-skills",
+  "owner": {
+    "name": "Harsh Patadia"
+  },
+  "metadata": {
+    "description": "Harsh Patadia's skills for Claude"
+  },
+  "plugins": [
+    {
+      "name": "business-team",
+      "description": "A full business team: operator, marketing, content, sales, offers, treasurer and delivery, with outreach, SEO and launch video specialists.",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./.claude/skills/operator",
+        "./.claude/skills/marketing",
+        "./.claude/skills/content",
+        "./.claude/skills/sales",
+        "./.claude/skills/offers",
+        "./.claude/skills/treasurer",
+        "./.claude/skills/delivery",
+        "./.claude/skills/outreach-intelligence",
+        "./.claude/skills/seo-analytics",
+        "./.claude/skills/launch-video-playbook"
+      ]
+    }
+  ]
+}
