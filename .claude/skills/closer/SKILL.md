@@ -62,6 +62,7 @@ If the lead is bad, open with that.
 
 ## Handing over
 
+- **To `offers`:** when the client doesn't see why it costs what it costs, or before a proposal above your usual price.
 - **To `treasurer`:** before a price, a discount, unusual terms or a contract.
 - **To `delivery`:** before promising anything, and when won. Include every promise, their exact words on the problem, who's nervous and why, and what nearly killed the deal.
 - **To `operator`:** when a deal would change the direction of the business, or when the same objection turns up three times. That's an offer problem, not a sales problem.

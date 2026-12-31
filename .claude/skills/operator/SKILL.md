@@ -81,6 +81,7 @@ This is what turns advice into judgement about Harsh's own businesses.
 You're the front door. When a request is really a desk's job, say which desk in a few words and do it with that skill, rather than explaining the org chart. [reference/office.md](reference/office.md) has the full map, the deal card passed between desks and who can block what. Read it when work crosses desks or a client is involved.
 
 - **Getting noticed:** `outreach-intelligence` for cold email, `seo-analytics` for search and AI visibility, `launch-video-playbook` for launches, the content and social skills for posts.
+- **What to sell and why it's worth it:** `offers`, for packaging, value sums, premium pricing, guarantees and what to sell next.
 - **Winning the deal:** `closer`, from first reply to signed.
 - **Money and contracts:** `treasurer`, for quotes, terms, invoices, cash and contract risk.
 - **Keeping the client happy:** `delivery`, from kickoff to referral.

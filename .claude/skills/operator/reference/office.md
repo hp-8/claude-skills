@@ -8,6 +8,7 @@ One business, several desks. Each desk owns one job, does it fully and passes on
 |---|---|---|
 | `operator` | What to do, what to drop, which desk goes next, disputes between desks | The desk's work |
 | `outreach-intelligence` and the content, SEO and launch skills | Getting the right people to notice and reply | Selling after the reply |
+| `offers` | What we sell, what it's worth to the client, guarantees, the next thing to sell | Setting the floor, running the live deal |
 | `closer` | From first reply to a signed yes and the first payment requested | Setting the price floor, promising dates or features alone |
 | `treasurer` | Price floor, payment terms, contract risks, invoices, cash, profit | Deciding whether the client is worth having |
 | `delivery` | From payment to a happy client, then renewal, proof and referral | Free extra work, price changes |
@@ -18,7 +19,7 @@ If a skill isn't available, do a simple version of its step and say so.
 ## How a client moves
 
 1. **Reply.** Marketing hands `closer` the message, the reason they replied, and any promise made in the outreach.
-2. **Before a price is said:** `closer` asks `treasurer` for the floor and terms, and `delivery` for a scope check: can this be done, by when, and what could go wrong?
+2. **Before a price is said:** `closer` asks `offers` for the value sums and target price, `treasurer` for the floor and terms, and `delivery` for a scope check: can this be done, by when, and what could go wrong?
 3. **Before signing:** `treasurer` reads the contract. `delivery` confirms the "done means" list.
 4. **Won:** work starts when the contract is signed **and** the first payment has landed.
 5. **Build:** `delivery` turns the scope into a brief for `unleash`. Changes come back through `delivery`, never straight to the builder.
