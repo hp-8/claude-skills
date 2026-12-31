@@ -69,7 +69,7 @@ Who it is for, proof, how it works, price or range, one easy way to talk. Ask th
 ## The moments that repeat
 
 - **Signup:** as late as possible, tied to something worth keeping. Offer the quickest method, and never lose what they made.
-- **Asking questions:** one idea per screen when personal, grouped when dull. Say why. Every answer must change something they can see, or remove the question.
+- **Asking questions:** one idea per screen when personal, grouped when dull. Say why. Every answer must change something they can see, or remove the question. Keep one heading and one main action per screen, and show the named stages once there are more than three questions.
 - **Permissions:** at the moment of use, with a reason, and working without it.
 - **Paywall:** after a real taste. State the price, the renewal date and how to cancel, on the screen itself. If a quiz ends in a price, say so at the start.
 - **Checkout:** total cost early, few fields, errors beside the field, a clear end.

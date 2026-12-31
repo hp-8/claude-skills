@@ -122,7 +122,7 @@ Skip this for small fixes or when they say to go straight to building. If nobody
 
 **Signs nobody was designing:** purple gradients, glowing edges, glass panels, rows of identical icon cards, small labels above every heading, invented statistics or testimonials, the elegant serif with one italic word used by habit. Any of these can be right if their taste or the project truly calls for it.
 
-**Never invent facts.** No made up reviews, numbers, logos, awards or people. Mark placeholders clearly.
+**Never invent facts.** No made up reviews, numbers, logos, awards or people. List what's missing in your reply, and keep placeholders out of the visible page, because visitors read them as broken.
 
 ## Readability is not negotiable
 
@@ -139,4 +139,5 @@ Skip this for small fixes or when they say to go straight to building. If nobody
 4. Is there one thing a visitor would describe to a friend?
 5. Is every line easy to read, and every claim true?
 6. Did you stay inside the mode?
-7. Have you used it, on desktop and phone, not just looked at it?
+7. Does the page look finished before anyone touches it? No empty columns waiting for a click, no controls competing with the main action.
+8. Have you used it, on desktop and phone, not just looked at it?
