@@ -1,0 +1,8 @@
+{
+  "name": "experience-studio",
+  "version": "1.0.0",
+  "description": "Learns your design taste from sites you love and hate, then designs with it: visuals, motion and flows, backed by graded evidence.",
+  "author": { "name": "Harsh Patadia", "url": "https://harshpatadia.com" },
+  "license": "MIT",
+  "keywords": ["design", "taste", "ux", "onboarding", "motion", "frontend"]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "experience-studio",
+  "owner": { "name": "Harsh Patadia" },
+  "metadata": { "description": "Design with your own taste." },
+  "plugins": [
+    { "name": "experience-studio", "source": "./", "description": "Learns your design taste from sites you love and hate, then designs with it." }
+  ]
+}
