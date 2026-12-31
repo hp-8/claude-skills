@@ -1,6 +1,6 @@
 ---
 name: experience-studio
-description: "Harsh Patadia's personal design taste, for both visuals and experience (journey, motion, micro-interactions, component choice). Read before designing, redesigning or critiquing any website, landing page, app UI or visual surface for Harsh or a client, on its own or together with the impeccable skill. Works in four modes: experience only (animations, micro-interactions, flow), design only (visuals), full (both), or taste (study a reference site, screenshot or recording Harsh shares, save why it works, and recall it for similar projects). Use taste mode for 'look at this site', 'I love this', 'I hate this', 'add this to my references'. Shows the direction for approval before building."
+description: "Harsh Patadia's personal design taste, for both visuals and experience (journey, motion, micro-interactions, component choice). Read before designing, redesigning or critiquing any website, landing page, app UI or visual surface for Harsh or a client, on its own or together with the impeccable skill. Works in four modes: experience only (animations, micro-interactions, flow), design only (visuals), full (both), or taste (study a reference site, screenshot or recording Harsh shares, save why it works, and recall it for similar projects). Also use for the psychology and shape of flows: onboarding, signup, paywall, checkout, empty states and coming back, by type of product. Use taste mode for 'look at this site', 'I love this', 'I hate this', 'add this to my references'. Shows the direction for approval before building."
 argument-hint: "[experience | design | full | taste] [page, component or reference]"
 ---
 
@@ -38,7 +38,7 @@ Take the mode from the command, such as `/experience-studio experience pricing p
 4. Show it working: a live preview or short recording of the key moments, before and after, with one line on why each exists. Wait for a yes before changing the real code. One or two small, clearly described changes can go straight in.
 5. Compare still screenshots from before and after. At rest, they should match apart from agreed changes.
 
-Changes to the steps in a flow are bigger than motion, so list them separately and get a yes for each.
+Changes to the steps in a flow are bigger than motion, so list them separately and get a yes for each. When the request is about a flow, such as onboarding, signup, a paywall or checkout, work from [reference/flows.md](reference/flows.md) and show its handover before drawing screens.
 
 ### Design mode
 
@@ -114,7 +114,7 @@ These work because each world is what the product does. They are not a model for
 
 Full mode only. Experience mode has its own steps above.
 
-A beautiful page that is dull or confusing to use has failed. Before showing a direction, read [reference/experience.md](reference/experience.md) and plan the journey, the first win, the reason to return and the motion. Look for existing components worth adapting (React Bits, 21st.dev) before building from scratch, and make them belong to this world.
+A beautiful page that is dull or confusing to use has failed. Before showing a direction, read [reference/experience.md](reference/experience.md) and plan the journey, the first win, the reason to return and the motion. Use [reference/flows.md](reference/flows.md) to shape any flow to the product, and [reference/psychology.md](reference/psychology.md) to check why a choice should work. Look for existing components worth adapting (React Bits, 21st.dev) before building from scratch, and make them belong to this world.
 
 For full strength work, also read [reference/unreal.md](reference/unreal.md). It uses award winning sites to set the bar, and lists what that level of ambition costs.
 
@@ -132,6 +132,7 @@ Show these together:
    - **Type and colour:** the fonts, the palette and what the accent is for.
    - **The one device:** what people will remember, and how it moves or responds.
    - **Experience:** the first win and how many steps it takes, the reason to come back, and the three to five micro-interactions that matter most.
+   - **Why it should work:** one or two findings from psychology.md, and how sure we are.
    - **Components:** which existing ones will be adapted, from where, and what gets built by hand.
    - **Page flow:** the sections in order, one line each.
    - **Volume:** full strength or turned down, and why.

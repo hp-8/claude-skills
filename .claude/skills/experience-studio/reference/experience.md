@@ -4,7 +4,7 @@ Read this for every new design and redesign, after finding the world and before 
 
 ## 1. Write the journey
 
-One line each, for this product and this visitor:
+If the product has an onboarding, signup, paywall or checkout, shape it with [flows.md](flows.md) first. Then one line each, for this product and this visitor:
 
 - **Arrive:** what they understand and can touch within five seconds.
 - **First win:** the first moment the product does something for them. Count the steps to it and cut every one you can. Let them try before signing up when the product allows it.
@@ -24,7 +24,7 @@ Motion supports retention, it does not create it. People come back because the p
 4. A real reason to return: a finished result, a new item, a reminder they asked for.
 5. Moments that feel good: a satisfying completion, a response with character.
 
-Never use fake urgency, guilt, hidden exits, confusing cancellation, streaks that punish, or notifications nobody asked for.
+Never use fake urgency, guilt, hidden exits, confusing cancellation, streaks that punish, or notifications nobody asked for. The evidence and the full line are in [psychology.md](psychology.md).
 
 Name one number that would show the experience works, such as the share of visitors who reach the first win, or who return within a week. Suggest the event to track. Never promise a retention result.
 
