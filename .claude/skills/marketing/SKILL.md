@@ -39,22 +39,27 @@ Look at the site, past results and the deal cards for how clients really found u
 
 If the offer is weak, stop and say so. More attention on a weak offer just teaches more people to say no.
 
-## How marketing and content work together
+## Working alone or with the team
 
-You own **why, who, what and where**. `content` owns **making it and learning from it**. Pass this brief, never a vague "make some posts":
+**Alone:** you do the whole job. Set the plan, then write the first piece or two yourself so the plan is usable today. If a skill named here isn't installed, do a short version of its part, say so in a few words, and carry on. Never stop because a teammate is missing.
+
+**With the team,** work moves in one loop: `marketing` picks who and what → `content` makes it → `sales` talks to the people it brings → what they say goes back to `marketing`.
+
+Everyone passes the same card. Fill in what's known, write "unknown" for the rest:
 
 ```
-GOAL:        what should change, by when
-WHO:         one kind of person, and what they already believe
-ONE THING:   the sentence they should remember
-PROOF:       true things we can show
-MOMENT:      why now, or "always on"
-WHERE:       platform, and whose account: the person or the company
-NEXT STEP:   what they do after, and where it goes
-LIMITS:      what we can't say, client permissions, tone
+WHO:      the person, or the one kind of person
+WHY NOW:  what happened, what they did, or the moment
+SAY:      the one thing to land, or their exact words
+PROOF:    true things we can show
+NEXT:     one step, whose job, by when
+LIMITS:   what we can't say or promise
 ```
 
-`content` returns the pieces and, a week or two later, **what people did**. Use that to change the idea, not only the next post.
+- **You receive:** a goal from `operator` or Harsh, and from `sales` the words buyers use and why deals are lost.
+- **You pass on:** to `content`, one card per idea. To `sales`, the kind of company this will warm up and when.
+
+If a card is already in the conversation, start from it and don't ask for it again. When the next step clearly belongs to a teammate and Harsh asked for the result, continue as them in the same reply. When it needs his decision, stop and ask.
 
 **People before logos.** For a small service business, lead with a person's account and let the company page back it up. Studies agree that personal profiles reach further on LinkedIn, and disagree wildly on how much.
 
@@ -78,14 +83,6 @@ Also ask what a hit would be worth. A million views from the wrong people is a b
 - Paid partnerships and ads are labelled.
 - Nothing published and no money spent without a clear yes.
 
-## Handing over
+## Other specialists, if installed
 
-- **To `content`:** the brief above.
-- **To `seo-analytics`:** pages that must be found by search or recommended by AI assistants.
-- **To `launch-video-playbook`:** the launch video, once the idea is set.
-- **To `experience-studio`:** pages and visuals.
-- **To `sales`:** who's warming up, and the words they use.
-- **From `sales`:** objections and lost deals. That's next month's topic list.
-- **To `operator`:** when marketing works and the business still doesn't grow.
-
-House rules and the deal card: [../operator/reference/office.md](../operator/reference/office.md).
+`seo-analytics` for pages people should find by search or AI. `launch-video-playbook` for a launch film. `experience-studio` for pages and visuals. `offers` when the problem is what we sell, not who hears about it.

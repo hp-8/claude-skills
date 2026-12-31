@@ -44,7 +44,7 @@ About three months of honest effort before judging, unless it's clearly dead. Th
 
 ## Free tools that bring clients
 
-`offers` designs them with `magnet`. Your job is to make them spread: a result worth showing others, a personal output, and a link that works without signing up. A calculator that says "you lose 21 hours a week" gets passed to a boss. A PDF doesn't.
+Solve one small problem completely and make the next one obvious. Then make it spread: a result worth showing others, a personal output, and a link that works without signing up. A calculator that says "you lose 21 hours a week" gets passed to a boss. A PDF doesn't.
 
 ## Ads, small
 

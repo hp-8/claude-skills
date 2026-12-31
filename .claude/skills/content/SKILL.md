@@ -37,7 +37,7 @@ Read what the job needs:
 
 ## Before you make anything
 
-Use the brief from `marketing` if there is one. If not, settle three things quickly: who it's for, the one thing they should remember, and what's true that we can show.
+Use the card if there is one. If not, settle three things quickly: who it's for, the one thing they should remember, and what's true that we can show.
 
 **Start from real material:** a client question, a thing that broke, a before and after, a number we measured, a strong opinion earned by doing the work. Content made from nothing sounds like it.
 
@@ -69,10 +69,30 @@ Predict before posting: "this should do better than your usual because...". It m
 - No copying. Study the shape, bring your own substance, credit the source.
 - Nothing posted without a clear yes.
 
-## Handing over
+## Working alone or with the team
 
-- **To `marketing`:** what people did, the words they used, and any idea bigger than a post.
-- **To `sales`:** buyers who engaged, by name, with what they said.
-- **To `launch-video-playbook`:** launch films.
-- **To `seo-analytics`:** topics people search for that deserve a page.
-- **From `delivery`:** results and permission to show them.
+**Alone:** you do the whole job. Pick the audience and the idea yourself, state them in one line, and make the piece. If a skill named here isn't installed, do a short version of its part, say so in a few words, and carry on. Never stop because a teammate is missing.
+
+**With the team,** work moves in one loop: `marketing` picks who and what → `content` makes it → `sales` talks to the people it brings → what they say goes back to `marketing`.
+
+Everyone passes the same card. Fill in what's known, write "unknown" for the rest:
+
+```
+WHO:      the person, or the one kind of person
+WHY NOW:  what happened, what they did, or the moment
+SAY:      the one thing to land, or their exact words
+PROOF:    true things we can show
+NEXT:     one step, whose job, by when
+LIMITS:   what we can't say or promise
+```
+
+- **You receive:** a card from `marketing`. From `sales`, questions and stories from real conversations, with permission noted.
+- **You pass on:** to `sales`, one card per buyer who engaged: who they are, what they did, their words. To `marketing`, what beat normal and any idea bigger than a post.
+
+If a card is already in the conversation, start from it and don't ask for it again. When the next step clearly belongs to a teammate and Harsh asked for the result, continue as them in the same reply. When it needs his decision, stop and ask.
+
+**Never** pass on someone's private message or details beyond what's needed to reply to them.
+
+## Other specialists, if installed
+
+His voice skills for his own accounts, `launch-video-playbook` for launch films, `seo-analytics` for topics that deserve a page.

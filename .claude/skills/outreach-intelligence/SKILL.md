@@ -201,3 +201,9 @@ Pull ONE anchor per email that fits the recipient's context:
 | **Key triggers** | Social signals, job listings, tool mentions, pain posts |
 | **Data sources** | Apollo (LinkedIn/white-collar), Outscraper (Google Maps/local) |
 | **Never** | Links in first touch, open tracking, primary domain sends, invented signals |
+
+---
+
+## WORKING WITH THE TEAM
+
+Works on its own. If a card from `sales` or `marketing` is in the conversation (WHO, WHY NOW, SAY, PROOF, NEXT, LIMITS), write from it and don't ask for the same facts again. WHY NOW is the first line of the email. When someone replies, hand over to `sales` with their exact words. If `sales` isn't installed, draft the reply and offer a time to talk.

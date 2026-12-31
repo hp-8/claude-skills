@@ -9,19 +9,13 @@ No third-party or default skills are included.
 
 ## The business team
 
-Seven desks that hand work to each other, plus three specialists. Start with `operator` and it sends you to the right one.
+Version one, five skills. Each works alone, and together they form a loop:
 
-| Desk | Job |
-|---|---|
-| `operator` | Decides what to do and which desk does it |
-| `marketing` | Who should know us, for what, and where |
-| `content` | Makes the posts, videos and scripts, and learns from them |
-| `sales` | Finds clients and takes them to signed |
-| `offers` | What to sell, what it's worth, how to charge more |
-| `treasurer` | Prices, terms, contracts and cash |
-| `delivery` | Keeps clients happy, then gets proof and referrals |
+`marketing` picks who and what → `content` makes it → `sales` talks to the people it brings → what they say goes back to `marketing`
 
-Specialists: `outreach-intelligence`, `seo-analytics`, `launch-video-playbook`.
+`outreach-intelligence` writes the first messages. `operator` decides what to do and sends work to the right place. They pass each other one six line card.
+
+Waiting in this repo until they're needed: `offers`, `treasurer`, `delivery`, `seo-analytics`, `launch-video-playbook`. To switch one on, add it to `.claude-plugin/marketplace.json`.
 
 **Install in Claude Code:**
 

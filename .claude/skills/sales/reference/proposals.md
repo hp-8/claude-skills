@@ -20,7 +20,7 @@ Proposify's own data has winning proposals slightly shorter than losing ones. Th
 
 **AI work:** state what the system will and won't handle, how mistakes get caught, when a person checks, and who pays running costs. Never write "100% accurate" or "fully autonomous".
 
-Check before sending: could the buyer forward this to their boss without explaining anything? Is every number sourced? Has `treasurer` cleared the price and `delivery` the dates?
+Check before sending: could the buyer forward this to their boss without explaining anything? Is every number sourced? Are the price and the dates cleared?
 
 ## Follow ups
 

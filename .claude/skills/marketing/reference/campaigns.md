@@ -51,7 +51,7 @@ Something is suddenly everywhere. Decide in ten minutes:
 3. **Could it hurt anyone, or look like cashing in?** If maybe, stay out.
 4. **Can we ship within hours?** X drops posts from its main feed after 48 hours, and the first good explanation usually wins.
 
-Three yeses and a clean third answer: go. Send `content` a two line brief. Check the facts twice, because speed is where mistakes come from. Simple and first beats polished and late.
+Three yeses and a clean third answer: go. Send `content` the card with just WHY NOW and SAY filled in. Check the facts twice, because speed is where mistakes come from. Simple and first beats polished and late.
 
 **Be ready beforehand:** a list of known dates (big product launches, trade events, new rules), templates, a working demo setup, and clear permission on what can be posted without asking.
 
