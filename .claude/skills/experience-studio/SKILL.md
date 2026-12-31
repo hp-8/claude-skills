@@ -1,7 +1,7 @@
 ---
 name: experience-studio
-description: "Harsh Patadia's personal design taste, for both visuals and experience (journey, motion, micro-interactions, component choice). Read before designing, redesigning or critiquing any website, landing page, app UI or visual surface for Harsh or a client, on its own or together with the impeccable skill. Works in three modes: experience only (animations, micro-interactions, flow), design only (visuals), or full (both). Shows the direction for approval before building."
-argument-hint: "[experience | design | full] [page or component]"
+description: "Harsh Patadia's personal design taste, for both visuals and experience (journey, motion, micro-interactions, component choice). Read before designing, redesigning or critiquing any website, landing page, app UI or visual surface for Harsh or a client, on its own or together with the impeccable skill. Works in four modes: experience only (animations, micro-interactions, flow), design only (visuals), full (both), or taste (study a reference site, screenshot or recording Harsh shares, save why it works, and recall it for similar projects). Use taste mode for 'look at this site', 'I love this', 'I hate this', 'add this to my references'. Shows the direction for approval before building."
+argument-hint: "[experience | design | full | taste] [page, component or reference]"
 ---
 
 # Experience Studio
@@ -23,6 +23,7 @@ A small fix to an existing product keeps that product's look. Use this file to c
 |---|---|---|---|
 | **experience** | "add animations", "micro-interactions", "make it feel better", "improve the flow" | Motion, hover, press and focus feedback, transitions, scroll behaviour, loading, empty, error and success states, steps in a flow | Layout, colours, fonts, images, copy and brand when nothing is moving |
 | **design** | "just the visuals", "restyle this", "better type", "new look" | Type, colour, spacing, layout, imagery, component styling | What things do, the flow, existing motion, and copy |
+| **taste** | "look at this", "I love this", "save this reference" | The reference library only | Every project |
 | **full** | "redesign", "new site", "do everything" | Both, planned together | The facts, and anything Harsh says to keep |
 
 Take the mode from the command, such as `/experience-studio experience pricing page`, or from the words of the request. If only a page or component is named, touch only that. If the mode is truly unclear, ask one short question. For a brand new site, use full.
@@ -33,7 +34,7 @@ Take the mode from the command, such as `/experience-studio experience pricing p
 
 1. Use the current page as a visitor on desktop and phone. List where it feels slow, dead, abrupt or confusing.
 2. Read [reference/experience.md](reference/experience.md). Fill in the motion table and pick the three to seven changes that matter most, ranked by how much they help the visitor.
-3. Match the motion to the look that already exists: a calm page gets calm motion. Skip the world finding and the literalness table below.
+3. Recall any saved lessons about this moment from [reference/taste.md](reference/taste.md). Match the motion to the look that already exists: a calm page gets calm motion. Skip the world finding and the literalness table below.
 4. Show it working: a live preview or short recording of the key moments, before and after, with one line on why each exists. Wait for a yes before changing the real code. One or two small, clearly described changes can go straight in.
 5. Compare still screenshots from before and after. At rest, they should match apart from agreed changes.
 
@@ -45,6 +46,10 @@ Changes to the steps in a flow are bigger than motion, so list them separately a
 2. For a new look, find the world and show the direction as described below, without the experience and motion planning. For a polish of the current look, keep its identity and show before and after pictures.
 3. Restyle every state that exists, not just the resting one.
 4. Afterwards, go through the main actions again and confirm they behave as before.
+
+### Taste mode
+
+Follow [reference/taste.md](reference/taste.md): look properly, work out why it works, compare with what Harsh felt, save the lesson. No designing, unless asked.
 
 ### Full mode
 
@@ -61,6 +66,8 @@ A world is the mood, material and behaviour that make this site feel like itself
 - How they should feel, in two or three plain words.
 - What would make them leave or take this less seriously.
 - What already exists and is worth keeping: artwork, colours, type, voice.
+
+**Then recall.** Use the second half of [reference/taste.md](reference/taste.md) to pull the two or three saved lessons that fit this visitor and feeling. They sharpen the candidates below. They never supply the look.
 
 If the purpose or the feeling is unclear, ask Harsh before designing. One question here saves a whole wrong sketch.
 
@@ -121,6 +128,7 @@ Show these together:
 2. **The signature interaction, working** (full mode only). Make it live in the sketch page so Harsh can try it, even roughly. If it can't be made to work yet, show its steps as frames.
 3. **A short direction card:**
    - **World:** what it is in one plain sentence, who is visiting, what they should feel, and why this earns their trust.
+   - **Learned from:** the saved references used, with links, and what each became here. "None" is fine.
    - **Type and colour:** the fonts, the palette and what the accent is for.
    - **The one device:** what people will remember, and how it moves or responds.
    - **Experience:** the first win and how many steps it takes, the reason to come back, and the three to five micro-interactions that matter most.
